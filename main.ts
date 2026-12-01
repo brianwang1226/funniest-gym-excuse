@@ -3,7 +3,8 @@ import { join } from "node:path";
 
 // A real-person excuse for skipping the gym: walked all the way there,
 // caught my own reflection in the glass doors, and decided the walk home
-// counts as cardio. One sentence, one vivid detail, payoff on the last words.
+// counts as cardio. One sentence, one vivid detail, payoff on the last words
+// (the walk home is the whole workout).
 const line =
   "I walked all the way to the gym, caught my reflection in the glass doors, and decided the walk home counts as cardio.";
 
